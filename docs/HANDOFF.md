@@ -37,7 +37,7 @@
 
 ## 共用 webApps.html 與 GitHub 公開 webApps 目錄各自的登記及驗收狀態
 
-- **Local 測試清單（`webapp-kit/webApps.html`）**：已透過 `catalog.mjs --add tdee-macro` 與 `--refresh` 登記。
+- **Local 測試清單（`webapp-kit/webApps.html`）**：已透過 `catalog.mjs --add tdee-macro "TDEE & Macro"` 寫入 `catalog.local`；執行 `--refresh` 時因 `127.0.0.1:4417` 清單服務未啟動回傳 `fetch failed`，啟動服務後補跑 `--refresh` 即可。
 - **GitHub 公開目錄（`webApps`）**：**待 GH 發布員單線建倉與 Pages 發布後投遞 `directory-queue` 同步**（`tools/directory-names.json` 18 語系名稱已填妥驗證通過）。
 
 ## 本機預覽、測試、建置及發布指令

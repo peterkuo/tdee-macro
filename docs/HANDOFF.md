@@ -78,3 +78,11 @@ node ../webapp-kit/tools/stability-smoke.mjs tdee-macro
 
 - 下一步：由常駐窗口「**GH 發布員**」單線排隊建倉 `<owner>/tdee-macro`、推送 `main`、啟用 GitHub Pages、線上驗收並投遞 `directory-queue`；公開清單草稿建議：`TDEE & Macro — Instant Mifflin-St Jeor BMR, TDEE and macro gram calculator. Offline, no login.`（繁中：`免登入離線算出 BMR、TDEE 與蛋白質／碳水／脂肪克數配比`）。
 - 日後若要移除 `Beta` 轉正，須先通過 5 角色黑盒假人驗貨（Persona QA）。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T16:01:04.092Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/tdee-macro（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/tdee-macro/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs tdee-macro --sync --queue` 投遞至 `webApps` 待合批收錄。

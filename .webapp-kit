@@ -1,0 +1,20 @@
+{
+  "name": "tdee-macro",
+  "year": 2026,
+  "baseline": {
+    ".gitattributes": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
+    ".gitignore": "77b7151cf9d32ebd2722be2cf4ea982087619fe87dd849d557becb2e950ea4d4",
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "LICENSE": "e73d073e797e72013a32ccd990bf617d0a238fd5f7c4b97777744f83b7acbc2d",
+    "sw.js": "74f13b7741981a12d6bbd272ef7586800a549753ace0e2ef8e86b28a1c95f280",
+    "version.js": "446473e722f98b55c33294a870b76b4ed9219352a9824fb9dbbcbede90c6bbe7",
+    "tools/prepare-preview.mjs": "abd6d0105600772f94f9aa6cd94f1d63abe9c6c2a14b0c1d7a74ebe00939de52",
+    "tools/offline.mjs": "c3e915a3e8d8b3adbb4da2ed0e6c1695e98177cbc3391e4559637f5098eb1624",
+    "tools/history.mjs": "39030860970e9f220e4fa11a7473685bb0c7964e9e6d07f7513c09548e364ee5",
+    "tools/preview.mjs": "1f24639f3780be4eec68c23f0fa3d84379c54ca701d0a28d7f8076b5cbc45617",
+    "tools/publish.mjs": "0fd1a9ff1b0ce76b38c0e99f5c242e78b62b396f7a8807049ce303535ee784c0",
+    "tools/smoke.mjs": "288b1926a2b669e504214458e33aa1b4fb89fa373a45f2deafb9421006385a86",
+    "tools/directory-names.mjs": "d171d4dafaf2c39e45c6941805e4059f2a618f9e8885bf6d2c9c739f2a4f959b",
+    "docs/WEBAPP-RULES.md": "3ebda287dffc26242d38d719efea9fc973693ef2ee7ffbe136819b5e221a6807"
+  }
+}

@@ -107,7 +107,8 @@ const messages = {
     "importedMsg": "JSON backup imported.",
     "importFailedMsg": "Invalid JSON backup file.",
     "clearedMsg": "Snapshots cleared.",
-    "errorFallback": "Something went wrong. Please reload or reset."
+    "errorFallback": "Something went wrong. Please reload or reset.",
+    "shareApp": "Share this app"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -215,7 +216,8 @@ const messages = {
     "importedMsg": "已匯入 JSON 備份。",
     "importFailedMsg": "JSON 備份檔格式無效。",
     "clearedMsg": "已清空本機紀錄。",
-    "errorFallback": "發生未預期錯誤，請重新載入或重設。"
+    "errorFallback": "發生未預期錯誤，請重新載入或重設。",
+    "shareApp": "分享這個 App"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -323,7 +325,8 @@ const messages = {
     "importedMsg": "已导入 JSON 备份。",
     "importFailedMsg": "JSON 文件无效。",
     "clearedMsg": "已清空记录。",
-    "errorFallback": "发生意外错误，请刷新或重置。"
+    "errorFallback": "发生意外错误，请刷新或重置。",
+    "shareApp": "分享这个 App"
   },
   "ja": {
     "name": "日本語",
@@ -431,7 +434,8 @@ const messages = {
     "importedMsg": "JSON を読み込みました。",
     "importFailedMsg": "無効な JSON ファイルです。",
     "clearedMsg": "履歴を消去しました。",
-    "errorFallback": "エラーが発生しました。再読み込みしてください。"
+    "errorFallback": "エラーが発生しました。再読み込みしてください。",
+    "shareApp": "このアプリを共有"
   },
   "ko": {
     "name": "한국어",
@@ -539,7 +543,8 @@ const messages = {
     "importedMsg": "JSON 백업을 불러왔습니다.",
     "importFailedMsg": "유효하지 않은 JSON 파일입니다.",
     "clearedMsg": "기록을 비웠습니다.",
-    "errorFallback": "오류가 발생했습니다. 새로고침하세요."
+    "errorFallback": "오류가 발생했습니다. 새로고침하세요.",
+    "shareApp": "이 앱 공유하기"
   },
   "es": {
     "name": "Español",
@@ -647,7 +652,8 @@ const messages = {
     "importedMsg": "Respaldo JSON importado.",
     "importFailedMsg": "Archivo JSON no válido.",
     "clearedMsg": "Registros eliminados.",
-    "errorFallback": "Ocurrió un error. Recarga la página."
+    "errorFallback": "Ocurrió un error. Recarga la página.",
+    "shareApp": "Compartir esta app"
   },
   "pt": {
     "name": "Português",
@@ -755,7 +761,8 @@ const messages = {
     "importedMsg": "Backup JSON importado.",
     "importFailedMsg": "Arquivo JSON inválido.",
     "clearedMsg": "Registros limpos.",
-    "errorFallback": "Erro inesperado. Recarregue a página."
+    "errorFallback": "Erro inesperado. Recarregue a página.",
+    "shareApp": "Compartilhar este app"
   },
   "fr": {
     "name": "Français",
@@ -863,7 +870,8 @@ const messages = {
     "importedMsg": "JSON importé.",
     "importFailedMsg": "Fichier JSON invalide.",
     "clearedMsg": "Historique vidé.",
-    "errorFallback": "Erreur inattendue. Rechargez la page."
+    "errorFallback": "Erreur inattendue. Rechargez la page.",
+    "shareApp": "Partager cette app"
   },
   "de": {
     "name": "Deutsch",
@@ -971,7 +979,8 @@ const messages = {
     "importedMsg": "JSON importiert.",
     "importFailedMsg": "Ungültige JSON-Datei.",
     "clearedMsg": "Verlauf geleert.",
-    "errorFallback": "Fehler aufgetreten. Bitte neu laden."
+    "errorFallback": "Fehler aufgetreten. Bitte neu laden.",
+    "shareApp": "Diese App teilen"
   },
   "it": {
     "name": "Italiano",
@@ -1079,7 +1088,8 @@ const messages = {
     "importedMsg": "JSON importato.",
     "importFailedMsg": "File JSON non valido.",
     "clearedMsg": "Cronologia svuotata.",
-    "errorFallback": "Errore imprevisto. Ricarica la pagina."
+    "errorFallback": "Errore imprevisto. Ricarica la pagina.",
+    "shareApp": "Condividi questa app"
   },
   "ru": {
     "name": "Русский",
@@ -1187,7 +1197,8 @@ const messages = {
     "importedMsg": "JSON импортирован.",
     "importFailedMsg": "Неверный файл JSON.",
     "clearedMsg": "Очищено.",
-    "errorFallback": "Ошибка. Перезагрузите страницу."
+    "errorFallback": "Ошибка. Перезагрузите страницу.",
+    "shareApp": "Поделиться приложением"
   },
   "tr": {
     "name": "Türkçe",
@@ -1295,7 +1306,8 @@ const messages = {
     "importedMsg": "JSON içe aktarıldı.",
     "importFailedMsg": "Geçersiz JSON dosyası.",
     "clearedMsg": "Temizlendi.",
-    "errorFallback": "Bir hata oluştu. Sayfayı yenileyin."
+    "errorFallback": "Bir hata oluştu. Sayfayı yenileyin.",
+    "shareApp": "Bu uygulamayı paylaş"
   },
   "ar": {
     "name": "العربية",
@@ -1403,7 +1415,8 @@ const messages = {
     "importedMsg": "تم استيراد JSON.",
     "importFailedMsg": "ملف JSON غير صالح.",
     "clearedMsg": "تم المسح.",
-    "errorFallback": "حدث خطأ غير متوقع."
+    "errorFallback": "حدث خطأ غير متوقع.",
+    "shareApp": "شارك هذا التطبيق"
   },
   "hi": {
     "name": "हिन्दी",
@@ -1511,7 +1524,8 @@ const messages = {
     "importedMsg": "JSON आयात हुआ।",
     "importFailedMsg": "अमान्य JSON फ़ाइल।",
     "clearedMsg": "साफ़ किया गया।",
-    "errorFallback": "त्रुटि हुई। कृपया रीलोड करें।"
+    "errorFallback": "त्रुटि हुई। कृपया रीलोड करें।",
+    "shareApp": "यह ऐप शेयर करें"
   },
   "bn": {
     "name": "বাংলা",
@@ -1619,7 +1633,8 @@ const messages = {
     "importedMsg": "JSON আমদানি হয়েছে।",
     "importFailedMsg": "অবৈধ JSON ফাইল।",
     "clearedMsg": "সব মুছে ফেলা হয়েছে।",
-    "errorFallback": "ত্রুটি ঘটেছে। রিলোড করুন।"
+    "errorFallback": "ত্রুটি ঘটেছে। রিলোড করুন।",
+    "shareApp": "এই অ্যাপটি শেয়ার করুন"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -1727,7 +1742,8 @@ const messages = {
     "importedMsg": "JSON diimpor.",
     "importFailedMsg": "File JSON tidak valid.",
     "clearedMsg": "Dikosongkan.",
-    "errorFallback": "Terjadi kesalahan. Muat ulang halaman."
+    "errorFallback": "Terjadi kesalahan. Muat ulang halaman.",
+    "shareApp": "Bagikan aplikasi ini"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -1835,7 +1851,8 @@ const messages = {
     "importedMsg": "Đã nhập JSON.",
     "importFailedMsg": "Tệp JSON không hợp lệ.",
     "clearedMsg": "Đã xóa hết.",
-    "errorFallback": "Có lỗi xảy ra. Vui lòng tải lại."
+    "errorFallback": "Có lỗi xảy ra. Vui lòng tải lại.",
+    "shareApp": "Chia sẻ ứng dụng này"
   },
   "th": {
     "name": "ไทย",
@@ -1943,7 +1960,8 @@ const messages = {
     "importedMsg": "นำเข้า JSON แล้ว",
     "importFailedMsg": "ไฟล์ JSON ไม่ถูกต้อง",
     "clearedMsg": "ล้างประวัติแล้ว",
-    "errorFallback": "เกิดข้อผิดพลาด กรุณาโหลดใหม่"
+    "errorFallback": "เกิดข้อผิดพลาด กรุณาโหลดใหม่",
+    "shareApp": "แชร์แอปนี้"
   }
 };
 
